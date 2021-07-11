@@ -79,6 +79,7 @@
 **Slots**
 ***
 • Micro SD Card and nano-SIM combo.ESIM Support
+<br/><br/>
 **Entradas**
 ***
 •Entrada con slot para tarjeta Micro SD y nano-SIM. Soporte para ESIM
