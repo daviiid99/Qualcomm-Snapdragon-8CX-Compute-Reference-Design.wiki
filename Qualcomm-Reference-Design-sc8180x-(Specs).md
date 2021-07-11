@@ -91,7 +91,15 @@
 **Alimentación**
 ***
 • Soporte para Quick Charge 3.0/ Carga rápida, entrada de 3.3V~16.5V, máxima de 5A, carga máxima soportada de 45W, aunque el software lo limita a 27W
+<br/><br/><br/>
+**Battery**
+***
+• ASUS C22N1813, Li-ion battery of 51Wh (6500mAh)
 <br/><br/>
+**Batería**
+***
+• Bateria ASUS C22N1813 de Li-ion con una capacidad de 51Wh (6500mAh)
+<br/><br/><br/>
 
 **Extras**
 ***
