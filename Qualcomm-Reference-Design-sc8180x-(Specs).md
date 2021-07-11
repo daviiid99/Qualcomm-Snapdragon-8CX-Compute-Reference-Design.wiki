@@ -3,19 +3,19 @@
 
 ## Hardware Specs:
 
+• 14-inch 1080p LCD screen, support automatic brightness, gravity sensor
+
 • 2 in 1 design with a full 360-degree hinge
 
 • Qualcomm 8cx processor, ARM64 architecture, 4 large core + 4 small core design, supports hardware virtualization but is disabled by firmware
 
-• LPDDR4 memory, supports the highest frequency 1866MHz, working frequency 1353MHz
+• 8GB LPDDR4 memory, supports the highest frequency 1866MHz, working frequency 1353MHz
 
 • UFS Variant 128gb UFS2.1 (extra 128gb UFS2.1 and 256gb NVME not currently accessible)
 
 • NVME Variant 512GB NVME (No extra drives)
 
 • LTE, WIFI6, 802.11b/g/n/ac/ad, GPS
-
-• 1080p resolution LCD screen, support automatic brightness, gravity sensor
 
 • Touch screen, support surface 3 generation and above stylus
 
